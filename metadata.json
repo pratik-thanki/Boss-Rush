@@ -1,0 +1,5 @@
+{
+  "name": "Boss Rush .io",
+  "description": "A dynamic boss-rush arena game where AI generates unique bosses with distinct patterns and visuals every round.",
+  "requestFramePermissions": []
+}
